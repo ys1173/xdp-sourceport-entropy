@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "xdp-entropy",
+    "xdp-entropy-ebpf",
+]
+resolver = "2"

@@ -1,0 +1,12 @@
+[package]
+name = "xdp-entropy-ebpf"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "xdp-entropy-ebpf"
+path = "src/main.rs"
+
+[dependencies]
+aya-ebpf = "0.1"
+aya-ebpf-macros = "0.1"
